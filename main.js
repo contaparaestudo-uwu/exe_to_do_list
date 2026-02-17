@@ -9,7 +9,7 @@ $(document).ready(function(){     //executa após o html carregar totalmente no 
             return false; //se false interrompe a exe.
         }
 
-        if ($('.box-list-item span').text() === "Texto")     //Se o que estiver na tela for o texto de exemplo (literalmente "Texto")...
+        if ($('.box-list-item span').first().text().trim() === "texto")     //Se o que estiver na tela for o texto de exemplo (literalmente "Texto")...
         {
             $('.box-list').empty();     //...Remove todos os elementos filhos da lista para deixá-la limpa para o novo conteúdo.
         }
