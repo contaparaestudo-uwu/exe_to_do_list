@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list</title>
+    <link rel="stylesheet" href="./main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>to do list</h1>
+            <div class="box-form">
+                <input placeholder="digite aqui sua tarefa" type="text" title="Adicione aqui sua tarefa" name="Texto de entrada" id="txtEntrada" autocomplete="off">
+                <button type="submit" id="btnAdc">adicionar</button>
+            </div>
+            <div class="botaoLimparDiv">
+                <button id="btnLimpar">limpar toda lista</button>
+            </div>
+            <div class="box-list">
+                <div class="box-list-item">
+                    <span>texto</span>
+                    <button class="btnRemo">x</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./lib.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
